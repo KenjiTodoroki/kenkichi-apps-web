@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>プロ野球背番号クイズ | けん吉アプリ</title>
+  <meta name="description" content="プロ野球背番号クイズのダウンロードページです。App Store / Google Play からダウンロードできます。">
+
+  <!-- OGP -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="プロ野球背番号クイズ | けん吉アプリ">
+  <meta property="og:description" content="日本のプロ野球12球団の選手と背番号を覚えられるクイズアプリ。">
+  <meta property="og:url"         content="https://kenkichi-apps.com/quiz">
+
+  <!-- 端末に合わせてストアへ自動で移動する（パソコンなどはこのページを表示） -->
+  <script>
+    (function () {
+      var APP_STORE   = 'https://apps.apple.com/jp/app/id6737540072';
+      var GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=com.kenkichiapps.baseballplayerquiz';
+
+      var ua = navigator.userAgent;
+      var isAndroid = /Android/i.test(ua);
+      // iPad は Mac と名乗ることがあるため、タッチ対応の Mac は iPad とみなす
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                  (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+
+      // replace を使い、「戻る」でこのページに戻って再度移動するのを防ぐ
+      if (isAndroid) {
+        location.replace(GOOGLE_PLAY);
+      } else if (isIOS) {
+        location.replace(APP_STORE);
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="wrapper">
+      <img
+        src="assets/x-avatar.png"
+        alt="けん吉アプリ ロゴ"
+        class="header-logo"
+        onerror="this.style.display='none'"
+      >
+      <div class="header-text">
+        <h1>けん吉アプリ <span style="font-weight:400;font-size:.7em;opacity:.85;">Kenkichi Apps</span></h1>
+        <p class="header-sub">スマートフォンアプリの企画・開発・運営</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrapper">
+
+      <!-- ===== ダウンロード ===== -->
+      <section id="download">
+        <h2>アプリのダウンロード</h2>
+        <div class="app-list">
+
+          <div class="app-card">
+            <div class="app-icon-wrap">
+              <img
+                src="assets/app-icon.png"
+                alt="プロ野球背番号クイズ アプリアイコン"
+                class="app-icon"
+                onerror="this.style.visibility='hidden'"
+              >
+            </div>
+            <div class="app-info">
+              <h3>プロ野球背番号クイズ</h3>
+              <p class="app-desc">
+                日本のプロ野球12球団の選手と背番号を覚えられるクイズアプリ。
+                通勤・通学のスキマ時間に楽しみながら選手名鑑の知識が身につきます。
+              </p>
+              <div class="store-links">
+                <a
+                  class="store-badge"
+                  href="https://apps.apple.com/jp/app/id6737540072"
+                >App Store で見る</a>
+                <a
+                  class="store-badge"
+                  href="https://play.google.com/store/apps/details?id=com.kenkichiapps.baseballplayerquiz"
+                >Google Play で見る</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.app-list -->
+
+        <p class="contact-note">
+          スマートフォン・タブレットでは、自動でストアへ移動します。<br>
+          移動しない場合は、お使いの端末に合わせて上のボタンを押してください。
+        </p>
+      </section>
+
+    </div><!-- /.wrapper -->
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="wrapper">
+      <a href="./">トップページ</a>
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="tokushoho.html">特定商取引法に基づく表記</a>
+      <p>© 2026 けん吉アプリ</p>
+    </div>
+  </footer>
+
+</body>
+</html>
